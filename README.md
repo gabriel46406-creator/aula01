@@ -2,7 +2,6 @@ Um dia sua avó estava doente. Então Chapeuzinho Vermelho foi levar vinho e bis
 
 Chapeuzinho Vermelho prometeu fazê-lo e seguiu seu caminho. Vovó morava no meio da floresta, a mais de meia hora de caminhada da aldeia. Na floresta Chapeuzinho Vermelho encontrou o lobo. Ela não sabia que ele era perigoso, então ela não estava com medo.
 
-
 “Bom dia Chapeuzinho Vermelho. Onde está indo?”, perguntou o lobo. “Vou levar vinho e biscoitos para a vovó porque ela está doente”, disse Chapeuzinho Vermelho. “Onde mora sua avó?” o lobo então perguntou. “Menos de meia hora adiante na floresta, na cabana sob os três grandes carvalhos”, disse Chapeuzinho Vermelho.
 
 O lobo, enquanto isso, estava pensando em algo totalmente diferente: que Chapeuzinho Vermelho era um bom pedaço de carne e provavelmente teria um sabor ainda melhor do que a avó durona. Se ele fosse esperto, poderia comer as duas. Então o lobo apareceu e disse: “Olhe para essas lindas flores. Você não quer dar uma olhada um pouco?”
