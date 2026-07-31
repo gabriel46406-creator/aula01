@@ -12,11 +12,6 @@ Chapeuzinho Vermelho queria escolher um lindo buquê para a vovó. Ainda era ced
 
 Enquanto isso, o lobo foi direto para a casa da avó e bateu na porta. “Quem está aí?” “Chapeuzinho Vermelho com vinho e biscoitos, abra!” “Entre. Não consigo me levantar”, disse a avó.
 
-Descobrir mais
-História
-Camas
-Perturbações do sono
-
 Quando o lobo estava dentro, ele pulou na cama e… comeu a avó de uma só vez. Depois vestiu a camisola, pôs o gorro e meteu-se na cama com as cortinas fechadas.
 
 Quando Chapeuzinho Vermelho chegou à cabana com os braços cheios de flores, surpreendeu-se ao encontrar a porta aberta. Lá dentro, tudo parecia tão estranho. Ela ficou com medo, mas não sabia por quê. “Bom dia”, disse Chapeuzinho Vermelho, mas ninguém respondeu. Então ela abriu as cortinas. A avó estava deitada na cama, mas ela parecia tão estranha com a touca de dormir sobre o rosto.
