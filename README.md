@@ -1,5 +1,5 @@
 Um dia sua avó estava doente. Então Chapeuzinho Vermelho foi levar vinho e biscoitos para ela. Isso certamente a faria se sentir melhor. Sua mãe lhe disse para não sair do caminho e ter cuidado. Ela também tinha que ser educada e se despedir da avó.
-
+gyiggig
 Chapeuzinho Vermelho prometeu fazê-lo e seguiu seu caminho. Vovó morava no meio da floresta, a mais de meia hora de caminhada da aldeia. Na floresta Chapeuzinho Vermelho encontrou o lobo. Ela não sabia que ele era perigoso, então ela não estava com medo.
 
 
